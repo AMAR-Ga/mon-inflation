@@ -51,14 +51,8 @@ où $s_i$ est la part du poste $i$ dans le budget et $I_i$ son indice de prix.
 
 ## Ce que j'ai appris
 
-<!-- À écrire avec tes propres mots : c'est la partie que le jury lira avec le plus d'attention.
-     Quelques pistes :
-     - Qu'est-ce qui t'a surpris dans les résultats ?
-     - Qu'as-tu compris sur la façon dont l'INSEE construit l'indice des prix (pondérations, panier, nomenclature) ?
-     - Quelle difficulté as-tu rencontrée, et comment l'as-tu résolue ?
-     - Quel lien avec ce que tu veux étudier ensuite ? -->
-
-*Section en cours de rédaction.*
+L'inflation n'est pas un chiffre unique. L'indice de l'INSEE est une moyenne pondérée de centaines de prix, et chaque ménage a ses propres pondérations. C'est pour cela que l'inflation ressentie s'écarte du chiffre officiel.
+Certains prix baissent, comme la téléphonie et internet. Des décisions publiques, comme le plafonnement des loyers, changent aussi l'inflation vécue selon qu'on est locataire ou propriétaire.
 
 ## Lancer le projet sur son ordinateur
 
