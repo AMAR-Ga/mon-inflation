@@ -1,6 +1,6 @@
 # Mon inflation à moi
 
-**L'inflation officielle mesure la hausse des prix pour un ménage moyen. Mais personne n'est un ménage moyen.** Ce projet calcule l'inflation personnelle de chacun à partir de son propre budget et des indices de prix officiels de l'INSEE.
+**L'inflation officielle mesure la hausse des prix pour un ménage moyen. Mais personne n'est un ménage moyen.** Ce projet calcule l'inflation personnelle de chacun à partir de son propre budget et des indices de prix officiels de l'INSEE. Développé avec l'aide de Claude (Anthropic). Les choix, l'analyse et les conclusions sont les miens.
 
 [**Essayer le calculateur**](https://amar-ga.github.io/mon-inflation/)
 
