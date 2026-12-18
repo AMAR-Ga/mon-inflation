@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon inflation à moi</title>
+  <meta name="description" content="Calculez votre inflation personnelle à partir de vos dépenses et des indices de prix officiels de l'INSEE.">
+  <meta name="theme-color" content="#fbfbfd">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <p class="hero-kicker">Mon inflation à moi</p>
+    <h1 class="hero-title" id="hero-title">Les prix ont augmenté depuis 2020. Et les vôtres&nbsp;?</h1>
+    <p class="hero-lede">L'INSEE mesure l'inflation pour un ménage moyen. Entrez ce que vous dépensez chaque mois pour calculer la vôtre, poste par poste, avec les mêmes indices officiels.</p>
+  </header>
+
+  <main class="layout">
+    <section class="budget" aria-labelledby="budget-title">
+      <div class="budget-head">
+        <h2 id="budget-title">Votre budget mensuel</h2>
+        <p class="budget-total">Total <strong id="total">0&nbsp;€</strong></p>
+      </div>
+      <div class="profiles" role="group" aria-label="Partir d'un exemple">
+        <span class="profiles-label">Partir d'un exemple</span>
+        <div class="segmented" id="profiles"></div>
+      </div>
+      <div id="groups"></div>
+      <p class="budget-note">Les montants restent dans votre navigateur. Rien n'est envoyé.</p>
+    </section>
+
+    <aside class="result" aria-live="polite">
+      <div class="result-card">
+        <div class="segmented segmented-small" id="periods" role="group" aria-label="Période"></div>
+        <label class="custom-start">Depuis
+          <select id="start-month"></select>
+        </label>
+
+        <div class="figures">
+          <div class="figure figure-you">
+            <span class="figure-label">Votre inflation</span>
+            <span class="figure-value" id="you">–</span>
+          </div>
+          <div class="figure figure-france">
+            <span class="figure-label">France</span>
+            <span class="figure-value" id="france">–</span>
+          </div>
+        </div>
+        <p class="verdict" id="verdict"></p>
+
+        <figure class="chart">
+          <div id="chart"></div>
+          <figcaption id="chart-caption">Évolution des prix, base 100 au départ de la période</figcaption>
+        </figure>
+      </div>
+    </aside>
+  </main>
+
+  <section class="drivers" aria-labelledby="drivers-title">
+    <h2 id="drivers-title">Ce qui fait monter vos prix</h2>
+    <p class="section-lede">Chaque poste pèse selon sa part dans votre budget. Un poste qui a beaucoup augmenté mais où vous dépensez peu compte peu.</p>
+    <ol class="drivers-list" id="drivers"></ol>
+  </section>
+
+  <section class="method" aria-labelledby="method-title">
+    <h2 id="method-title">Comment c'est calculé</h2>
+    <div class="method-cols">
+      <div>
+        <h3>Les données</h3>
+        <p>Les prix viennent des <a href="https://www.insee.fr/fr/metadonnees/source/serie/s1211">indices des prix à la consommation de l'INSEE</a> (base 2025, ensemble des ménages, France). Ils sont mis à jour chaque mois. Dernier mois disponible&nbsp;: <span id="last-month"></span>.</p>
+      </div>
+      <div>
+        <h3>La méthode</h3>
+        <p>Votre budget forme un panier fixe. Chaque poste évolue comme son indice INSEE, et pèse selon votre part de dépense. C'est la méthode de Laspeyres, la même que l'INSEE, à une différence près&nbsp;: l'INSEE met à jour son panier chaque année.</p>
+      </div>
+      <div>
+        <h3>Les limites</h3>
+        <p>Les prix suivis sont des moyennes nationales. Votre loyer, votre supermarché ou votre contrat d'énergie peuvent évoluer autrement. Le calcul suppose aussi que vous achetez la même chose qu'au départ, sans vous adapter aux hausses.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Projet étudiant open source. Code et méthode sur <a href="https://github.com/amar-ga/mon-inflation">GitHub</a>. Données&nbsp;: INSEE.</p>
+  </footer>
+</body>
+</html>
